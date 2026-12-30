@@ -144,13 +144,13 @@ Every repo follows the same engineering standards I hold production systems to:
 - **Test suites** - no network calls in tests; fakes are injected. CI on every push.
 - **Agentic automation** - scheduled GitHub Actions agents across the portfolio do real work and commit results autonomously.
 - **Regulated industry context** - fintech, manufacturing, and regulated software are first-class concerns throughout.
-- **Professional structure** - CHANGELOG, CONTRIBUTING, LICENSE, CODEOWNERS, ADR directory, and PR templates on every repo.
+- **Professional structure** - changelog, contributing guide, license, security policy, code owners, decision records and a committed lock file for every Python project. Workflows pin actions to commits and run with read-only tokens unless a job needs more.
 
 ---
 
 ## Industry focus
 
-**Fintech / Banking** - PCI-DSS, SOX ITGC, FFIEC, ISO 20022
+**Fintech / Banking** - PCI DSS, SOX ITGC, FFIEC, ISO 20022
 **Manufacturing** - IEC 62443, ISO 9001, ISO 27001
 **Regulated SaaS** - SOC 2 Type II, continuous compliance, audit trail automation
 
@@ -159,10 +159,10 @@ Every repo follows the same engineering standards I hold production systems to:
 ## Technology
 
 **Languages**: Python, TypeScript
-**Agentic**: LangGraph, FastMCP, Anthropic Claude, OpenRouter
+**Agentic**: MCP, FastMCP, Claude, OpenRouter
 **Platform**: Backstage, GitHub Actions, Kubernetes, Terraform
 **Observability**: OpenTelemetry, Dynatrace, PagerDuty, Prometheus, Grafana
-**Standards**: DORA, SPACE, SOC 2, ISO 27001, PCI-DSS
+**Standards**: DORA, SPACE, SOC 2, ISO/IEC 27001:2022, PCI DSS v4.0.1
 
 ---
 
