@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-30
+
+### Changed
+- Technology and standards lists match what the repositories use.
+
+### Security
+- GitHub Actions are pinned to commit hashes, and workflows run with read-only tokens unless a job needs more.
+
 ## 2026-12-13
 
 ### Added
