@@ -133,14 +133,6 @@ Every repo below carries its grade from this portfolio's own deterministic audit
 
 ---
 
-## Open source contributions
-
-Beyond building my own tools, I contribute to open-source security projects.
-
-- **[CVE Binary Tool](https://github.com/ossf/cve-bin-tool)** (OpenSSF) - documentation contribution ([#5856](https://github.com/ossf/cve-bin-tool/pull/5856)) adding a code-coverage guide to the test suite README. I set the project up locally and ran each documented command before writing it up rather than transcribing them.
-
----
-
 ## How this portfolio is built
 
 Every repo follows the same engineering standards I hold production systems to:

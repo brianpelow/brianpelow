@@ -8,6 +8,10 @@
 ### Security
 - GitHub Actions are pinned to commit hashes, and workflows run with read-only tokens unless a job needs more.
 
+### Removed
+- Open source contributions section. Its only entry, ossf/cve-bin-tool #5856, was
+  closed as a duplicate of #5717 and did not merge.
+
 ## 2026-12-13
 
 ### Added
