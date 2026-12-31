@@ -83,7 +83,7 @@ Every repo below carries its grade from this portfolio's own deterministic audit
 
 | Repo | What it does | Audit |
 |------|--------------|-------|
-| [agent-exam-readiness](https://github.com/brianpelow/agent-exam-readiness) | Deterministic exam-readiness check for bank AI agents. | A 97 |
+| [agent-exam-readiness](https://github.com/brianpelow/agent-exam-readiness) | Deterministic exam-readiness check for bank AI agents. | A 99 |
 | [cab-automation](https://github.com/brianpelow/cab-automation) | Change Advisory Board automation - AI-generated CAB packages, risk scoring, and deployment gates for regulated financial services | A 100 |
 | [code-compliance-auditor](https://github.com/brianpelow/code-compliance-auditor) | Deterministic multi-agent compliance auditor for GitHub repositories - security, compliance, and technical debt scoring with prioritized remediation | A 99 |
 | [compliance-chaos-engineer](https://github.com/brianpelow/compliance-chaos-engineer) | Chaos engineering for governance controls. | A 100 |
